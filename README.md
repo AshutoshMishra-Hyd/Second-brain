@@ -1,2 +1,1 @@
-# Second-brain
-A personal second brain that captures ideas, tracks learning and goals, tests knowledge, and keeps a decision journal
+Second Brain is a personal web app for capturing ideas, tracking learning, and keeping a record of what I build and why. Version one is a simple capture-and-search page. Later versions add AI tagging, quizzes, a weekly review, and family profiles. Every decision is recorded as a short note in the decisions folder.
